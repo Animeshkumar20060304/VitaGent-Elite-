@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Start Consultation - VitaGent Elite</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+.consult-section{
+display:flex;
+justify-content:center;
+align-items:center;
+padding:80px 20px;
+background:linear-gradient(135deg,#eafaf1,#ffffff);
+}
+
+.consult-box{
+background:white;
+width:450px;
+padding:40px;
+border-radius:12px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.consult-box h2{
+text-align:center;
+margin-bottom:20px;
+}
+
+.consult-box input,
+.consult-box select,
+.consult-box textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+.consult-box button{
+width:100%;
+padding:12px;
+background:#2ecc71;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+font-size:16px;
+}
+
+.consult-box button:hover{
+background:#27ae60;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">VitaGent<span>Elite</span></div>
+<nav>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+<a href="login.html"><button class="btn">Login</button></a>
+</header>
+
+<section class="consult-section">
+<div class="consult-box">
+
+<h2>Start Your Free Consultation</h2>
+
+<form onsubmit="return submitConsultation()">
+
+<input type="text" id="name" placeholder="Full Name" required>
+
+<input type="email" id="email" placeholder="Email Address" required>
+
+<select id="treatment" required>
+<option value="">Select Treatment</option>
+<option>Hair Regrowth</option>
+<option>Beard Growth</option>
+<option>Performance Care</option>
+<option>Skin Treatment</option>
+</select>
+
+<textarea id="message" rows="4" placeholder="Describe your concern"></textarea>
+
+<button type="submit">Submit Consultation</button>
+
+</form>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 VitaGent Elite</p>
+</footer>
+
+<!-- Chatbot -->
+<div class="chat-icon" onclick="toggleChat()">💬</div>
+
+<div class="chatbox" id="chatbox">
+<div class="chat-header">
+VitaGent Assistant
+<span onclick="toggleChat()">✖</span>
+</div>
+<div class="chat-messages" id="messages">
+<div class="bot">Hello 👋 How can I help you today?</div>
+</div>
+<div class="chat-input">
+<input type="text" id="input" placeholder="Type here..." onkeypress="enter(event)">
+<button onclick="send()">Send</button>
+</div>
+</div>
+
+<script src="script.js"></script>
+
+<script>
+function submitConsultation(){
+alert("Thank you! Our doctor will contact you shortly.");
+return false;
+}
+</script>
+
+</body>
+</html>

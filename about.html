@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About - VitaGent Elite</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<div class="logo">VitaGent<span>Elite</span></div>
+<nav>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+<button class="btn">Login</button>
+</header>
+
+<section class="page">
+<h2>About VitaGent Elite</h2>
+
+<p>
+VitaGent Elite is a modern men's wellness platform focused on providing
+doctor-backed, confidential, and personalized health solutions.
+</p>
+
+<br>
+
+<h3>Our Mission</h3>
+<p>
+To empower men with easy access to healthcare solutions through technology,
+professional consultation, and doorstep delivery.
+</p>
+
+<br>
+
+<h3>Why Choose Us?</h3>
+<ul style="list-style:none;">
+<li>✔ Certified Medical Experts</li>
+<li>✔ 100% Privacy Guaranteed</li>
+<li>✔ Secure Online Consultation</li>
+<li>✔ Discreet Packaging</li>
+</ul>
+
+</section>
+
+<footer>
+<p>© 2026 VitaGent Elite</p>
+</footer>
+
+<!-- Chatbot -->
+<div class="chat-icon" onclick="toggleChat()">💬</div>
+
+<div class="chatbox" id="chatbox">
+<div class="chat-header">
+VitaGent Assistant
+<span onclick="toggleChat()">✖</span>
+</div>
+<div class="chat-messages" id="messages">
+<div class="bot">Hello 👋 How can I help you today?</div>
+</div>
+<div class="chat-input">
+<input type="text" id="input" placeholder="Type here..." onkeypress="enter(event)">
+<button onclick="send()">Send</button>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

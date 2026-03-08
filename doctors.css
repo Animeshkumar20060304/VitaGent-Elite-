@@ -1,0 +1,105 @@
+body{
+font-family: 'Poppins', sans-serif;
+margin:0;
+background:#f4f7fb;
+}
+
+/* HERO SECTION */
+
+.doctor-hero{
+text-align:center;
+padding:60px 20px;
+background:linear-gradient(135deg,#30f150,#32ec3b);
+color:white;
+}
+
+.doctor-hero h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.doctor-hero p{
+font-size:18px;
+opacity:0.9;
+}
+
+/* DOCTOR CONTAINER */
+
+.doctor-container{
+display:flex;
+justify-content:center;
+gap:30px;
+padding:50px;
+flex-wrap:wrap;
+}
+
+/* DOCTOR CARD */
+
+.doctor-card{
+background:white;
+padding:25px;
+border-radius:15px;
+width:250px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+position:relative;
+transition:0.3s;
+}
+
+.doctor-card:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* EXPERIENCE BADGE */
+
+.exp{
+position:absolute;
+top:15px;
+right:15px;
+background:#86e717;
+color:white;
+padding:5px 10px;
+border-radius:20px;
+font-size:12px;
+}
+
+/* DOCTOR IMAGE */
+
+.doctor-card img{
+width:120px;
+height:120px;
+border-radius:50%;
+margin-bottom:15px;
+border:4px solid #25dd34;
+}
+
+/* NAME */
+
+.doctor-card h3{
+margin:10px 0 5px;
+}
+
+/* SPECIALITY */
+
+.speciality{
+color:#777;
+margin-bottom:15px;
+}
+
+/* BUTTON */
+
+button{
+background:#08df36;
+border:none;
+padding:10px 18px;
+color:white;
+border-radius:25px;
+cursor:pointer;
+font-size:14px;
+transition:0.3s;
+}
+
+button:hover{
+background:#007bff;
+}

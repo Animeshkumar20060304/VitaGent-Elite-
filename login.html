@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login - VitaGent Elite</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.login-container{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:linear-gradient(135deg,#eafaf1,#ffffff);
+}
+
+.login-box{
+background:white;
+padding:40px;
+width:350px;
+border-radius:12px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.login-box h2{
+margin-bottom:20px;
+}
+
+.login-box input{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+.login-box button{
+width:100%;
+padding:10px;
+margin-top:10px;
+background:#2ecc71;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+.login-box button:hover{
+background:#27ae60;
+}
+
+.toggle-password{
+font-size:13px;
+cursor:pointer;
+color:#2ecc71;
+}
+</style>
+</head>
+<body>
+
+<div class="login-container">
+<div class="login-box">
+
+<h2>Login to VitaGent Elite</h2>
+
+<input type="email" id="email" placeholder="Enter Email" required>
+<input type="password" id="password" placeholder="Enter Password" required>
+
+<div class="toggle-password" onclick="togglePassword()">Show Password</div>
+
+<button onclick="login()">Login</button>
+
+<p style="margin-top:15px;">
+<p>Don't have an account? <a href="sign.html">Sign Up</a></p>
+</p>
+
+</div>
+</div>
+
+<script>
+function togglePassword(){
+let pass=document.getElementById("password");
+if(pass.type==="password"){
+pass.type="text";
+}else{
+pass.type="password";
+}
+}
+
+function login(){
+let email=document.getElementById("email").value;
+let password=document.getElementById("password").value;
+
+if(email==="" || password===""){
+alert("Please fill all fields!");
+return;
+}
+
+// Dummy login validation
+if(email==="admin@gmail.com" && password==="1234"){
+alert("Login Successful!");
+window.location.href="index.html";
+}else{
+alert("Invalid Email or Password");
+}
+}
+</script>
+<script>
+  window.watsonAssistantChatOptions = {
+    integrationID: "7fedd1e8-b449-445e-97c9-c7230ceced27", // The ID of this integration.
+    region: "au-syd", // The region your integration is hosted in.
+    serviceInstanceID: "a00ba6d5-37f4-44e5-b181-8dd685736a2a", // The ID of your service instance.
+    onLoad: async (instance) => { await instance.render(); }
+  };
+  setTimeout(function(){
+    const t=document.createElement('script');
+    t.src="https://web-chat.global.assistant.watson.appdomain.cloud/versions/" + (window.watsonAssistantChatOptions.clientVersion || 'latest') + "/WatsonAssistantChatEntry.js";
+    document.head.appendChild(t);
+  });
+</script>
+</body>
+</html>

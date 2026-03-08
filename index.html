@@ -1,0 +1,90 @@
+
+</div><!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VitaGent Elite</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<link rel="stylesheet" href="treatmentstyle.css">
+<body>
+
+<header>
+<div class="logo">VitaGent<span>Elite</span></div>
+<nav>
+<a href="index.html">Home</a>
+<a href="treatments.html">Treatments</a>
+<a href="doctors.html">Doctors</a>
+<a href="contact.html">Contact</a>
+</nav>
+<button class="btn"><a href="login.html">login</a></button>
+</header>
+
+<section class="hero">
+<div class="hero-text">
+<h1>Modern Men's Health Solutions</h1>
+<p>Confidential. Doctor-backed. Delivered to your doorstep.</p>
+<a href="consultation.html"><button class="btn">Start Consultation</button></a>
+</div>
+<div class="hero-card">
+<h3>Free Online Consultation</h3>
+<p>Chat with certified experts in minutes.</p>
+</div>
+</section>
+
+<section class="treatments-preview">
+<h2>Popular Treatments</h2>
+<div class="cards">
+<div class="card">Hair Regrowth</div><a href="hair-regrowth.html"><button></button></a>
+<div class="card">Beard Growth</div>
+<div class="card">Performance Care</div>
+</div>
+</section>
+
+<section class="trust">
+<h2>Why Choose Us?</h2>
+<div class="trust-box">
+<div>✔ 50,000+ Customers</div>
+<div>✔ 100% Privacy</div>
+<div>✔ Certified Doctors</div>
+<div>✔ Discreet Delivery</div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 VitaGent Elite</p>
+</footer>
+
+<!-- Chatbot -->
+<div class="chat-icon" onclick="toggleChat()">💬</div>
+
+<div class="chatbox" id="chatbox">
+<div class="chat-header">
+VitaGent Assistant
+<span onclick="toggleChat()">✖</span>
+</div>
+<div class="chat-messages" id="messages">
+<div class="bot">Hello 👋 How can I help you today?</div>
+</div>
+<div class="chat-input">
+<input type="text" id="input" placeholder="Type here..." onkeypress="enter(event)">
+<button onclick="send()">Send</button>
+</div>
+</div>
+
+<script>
+  window.watsonAssistantChatOptions = {
+    integrationID: "7fedd1e8-b449-445e-97c9-c7230ceced27", // The ID of this integration.
+    region: "au-syd", // The region your integration is hosted in.
+    serviceInstanceID: "a00ba6d5-37f4-44e5-b181-8dd685736a2a", // The ID of your service instance.
+    onLoad: async (instance) => { await instance.render(); }
+  };
+  setTimeout(function(){
+    const t=document.createElement('script');
+    t.src="https://web-chat.global.assistant.watson.appdomain.cloud/versions/" + (window.watsonAssistantChatOptions.clientVersion || 'latest') + "/WatsonAssistantChatEntry.js";
+    document.head.appendChild(t);
+  });
+</script>
+</body>
+</html>
